@@ -46,3 +46,8 @@ This project demonstrates the ability to take a real-world local business need a
 ## Production hardening
 
 Before production use, gallery authentication and cloud-write credentials should be moved behind a server-side API with managed secrets. The public repository contains safe placeholders rather than browser-exposed credentials.
+
+
+## Interface direction
+
+The UI direction combines responsive product design with glassmorphism surfaces, layered gradients, soft depth, and purposeful motion. 3D-inspired cards, hover elevation, clear visual hierarchy, and state-aware color help users understand the product without overwhelming the workflow. Any motion should remain responsive, keyboard-friendly, readable on small screens, and respectful of reduced-motion preferences.
