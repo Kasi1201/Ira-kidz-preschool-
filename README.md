@@ -30,3 +30,19 @@ This project demonstrates product-focused frontend work, responsive UI design, i
 ## Security note
 
 Before production deployment, move owner authentication and gallery credentials to a secure backend.
+
+## Recruiter review
+
+This project demonstrates the ability to take a real-world local business need and turn it into a complete interactive web experience. The implementation combines responsive layout, animated visual hierarchy, vanilla JavaScript interaction, eligibility logic, contact actions, gallery behavior, and a client-friendly information architecture.
+
+## Technical decisions
+
+- Static delivery keeps hosting simple and inexpensive.
+- Semantic sections make the experience easy to navigate.
+- CSS variables and reusable visual patterns keep the theme consistent.
+- Interactive behaviors are implemented without a heavy framework.
+- Owner/gallery configuration is intentionally separated from public presentation.
+
+## Production hardening
+
+Before production use, gallery authentication and cloud-write credentials should be moved behind a server-side API with managed secrets. The public repository contains safe placeholders rather than browser-exposed credentials.
